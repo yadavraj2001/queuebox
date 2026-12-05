@@ -1,0 +1,21 @@
+name: Tests
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m unittest -v
+      - run: |
+          db="$RUNNER_TEMP/queuebox-ci.sqlite"
+          python3 queuebox.py --db "$db" enqueue word-count "CI smoke check"
+          python3 queuebox.py --db "$db" worker --once
+          python3 queuebox.py --db "$db" status | python3 -c 'import json,sys; assert json.load(sys.stdin)["counts"]["succeeded"] == 1'
+      - run: |
+          docker build --tag queuebox-ci .
+          docker volume create queuebox-ci
+          docker run --rm --mount source=queuebox-ci,target=/data queuebox-ci enqueue word-count "container smoke check"
+          docker run --rm --mount source=queuebox-ci,target=/data queuebox-ci worker --once
+          docker run --rm --mount source=queuebox-ci,target=/data queuebox-ci status | python3 -c 'import json,sys; assert json.load(sys.stdin)["counts"]["succeeded"] == 1'

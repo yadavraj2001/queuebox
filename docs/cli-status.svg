@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="475" viewBox="0 0 620 475" role="img" aria-label="Actual QueueBox CLI status output showing one succeeded task and word count result">
+<rect width="100%" height="100%" rx="14" fill="#101827"/>
+<text x="22" y="22" fill="#93c5fd" font-family="system-ui,sans-serif" font-size="13">QueueBox • Captured terminal output</text>
+<text x="22" y="46" fill="#6ee7b7" font-family="monospace" font-size="14" xml:space="preserve">$ python queuebox.py status</text>
+<text x="22" y="65" fill="#e2e8f0" font-family="monospace" font-size="14" xml:space="preserve">{</text>
+<text x="22" y="84" fill="#e2e8f0" font-family="monospace" font-size="14" xml:space="preserve">  &quot;counts&quot;: {</text>
+<text x="22" y="103" fill="#e2e8f0" font-family="monospace" font-size="14" xml:space="preserve">    &quot;queued&quot;: 0,</text>
+<text x="22" y="122" fill="#e2e8f0" font-family="monospace" font-size="14" xml:space="preserve">    &quot;running&quot;: 0,</text>
+<text x="22" y="141" fill="#e2e8f0" font-family="monospace" font-size="14" xml:space="preserve">    &quot;succeeded&quot;: 1,</text>
+<text x="22" y="160" fill="#e2e8f0" font-family="monospace" font-size="14" xml:space="preserve">    &quot;dead&quot;: 0</text>
+<text x="22" y="179" fill="#e2e8f0" font-family="monospace" font-size="14" xml:space="preserve">  },</text>
+<text x="22" y="198" fill="#e2e8f0" font-family="monospace" font-size="14" xml:space="preserve">  &quot;expired_leases&quot;: 0,</text>
+<text x="22" y="217" fill="#e2e8f0" font-family="monospace" font-size="14" xml:space="preserve">  &quot;recent&quot;: [</text>
+<text x="22" y="236" fill="#e2e8f0" font-family="monospace" font-size="14" xml:space="preserve">    {</text>
+<text x="22" y="255" fill="#e2e8f0" font-family="monospace" font-size="14" xml:space="preserve">      &quot;id&quot;: &quot;b062390c8eee41b9872f9c4395d25e44&quot;,</text>
+<text x="22" y="274" fill="#e2e8f0" font-family="monospace" font-size="14" xml:space="preserve">      &quot;kind&quot;: &quot;word-count&quot;,</text>
+<text x="22" y="293" fill="#e2e8f0" font-family="monospace" font-size="14" xml:space="preserve">      &quot;state&quot;: &quot;succeeded&quot;,</text>
+<text x="22" y="312" fill="#e2e8f0" font-family="monospace" font-size="14" xml:space="preserve">      &quot;attempts&quot;: 1,</text>
+<text x="22" y="331" fill="#e2e8f0" font-family="monospace" font-size="14" xml:space="preserve">      &quot;max_attempts&quot;: 3,</text>
+<text x="22" y="350" fill="#e2e8f0" font-family="monospace" font-size="14" xml:space="preserve">      &quot;error&quot;: null,</text>
+<text x="22" y="369" fill="#e2e8f0" font-family="monospace" font-size="14" xml:space="preserve">      &quot;result&quot;: {</text>
+<text x="22" y="388" fill="#e2e8f0" font-family="monospace" font-size="14" xml:space="preserve">        &quot;words&quot;: 5</text>
+<text x="22" y="407" fill="#e2e8f0" font-family="monospace" font-size="14" xml:space="preserve">      }</text>
+<text x="22" y="426" fill="#e2e8f0" font-family="monospace" font-size="14" xml:space="preserve">    }</text>
+<text x="22" y="445" fill="#e2e8f0" font-family="monospace" font-size="14" xml:space="preserve">  ]</text>
+<text x="22" y="464" fill="#e2e8f0" font-family="monospace" font-size="14" xml:space="preserve">}</text>
+</svg>
